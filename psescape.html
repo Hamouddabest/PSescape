@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#080b16">
+<title>PsEscape</title>
+<style>
+:root{color-scheme:dark;--bg:#080b16;--panel:#11182a;--line:#263451;--cyan:#58e1ff;--muted:#9aa9c4}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% -20%,#17335a 0,transparent 55%),var(--bg);color:#f3f7ff;font:16px system-ui,-apple-system,Segoe UI,sans-serif;display:grid;place-items:center;padding:24px}
+main{width:min(100%,720px)}
+.brand{display:flex;align-items:center;gap:14px;margin-bottom:26px}
+.mark{width:48px;height:48px;border:1px solid #36728d;border-radius:14px;display:grid;place-items:center;color:var(--cyan);font-weight:900;font-size:23px;box-shadow:0 0 28px #42d9ff22}
+h1{font-size:clamp(30px,7vw,48px);letter-spacing:-1.8px;margin:0}
+.sub{margin:4px 0 0;color:var(--muted)}
+.panel{background:linear-gradient(145deg,#141e34,#0e1424);border:1px solid var(--line);border-radius:20px;padding:24px;box-shadow:0 20px 70px #0006}
+.status{display:flex;align-items:center;gap:10px;color:#9fffd0;font-size:14px;font-weight:700}
+.dot{width:9px;height:9px;border-radius:50%;background:#54e6a5;box-shadow:0 0 14px #54e6a5}
+h2{margin:18px 0 8px;font-size:23px}
+p{line-height:1.6;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:22px}
+.item{background:#0b1120;border:1px solid var(--line);border-radius:13px;padding:14px}
+.item b{display:block;font-size:13px;color:var(--muted);margin-bottom:6px}
+.item span{font-weight:700}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+a{display:inline-block;text-decoration:none;border-radius:12px;padding:12px 16px;font-weight:700}
+.primary{background:var(--cyan);color:#06111a}
+.secondary{border:1px solid var(--line);color:#eaf4ff}
+.note{font-size:13px;margin-top:20px;border-top:1px solid var(--line);padding-top:16px}
+@media(max-width:480px){.grid{grid-template-columns:1fr}.panel{padding:19px}}
+</style>
+</head>
+<body>
+<main>
+  <header class="brand"><div class="mark">PS</div><div><h1>PsEscape</h1><div class="sub">PlayStation research project</div></div></header>
+  <section class="panel">
+    <div class="status"><span class="dot"></span> Website online</div>
+    <h2>Welcome to PsEscape</h2>
+    <p>This is the PsEscape project landing page. It confirms that the GitHub Pages site is reachable. It does not run an exploit, modify console settings, or load payloads.</p>
+    <div class="grid">
+      <div class="item"><b>PROJECT</b><span>PsEscape</span></div>
+      <div class="item"><b>TEST TARGET</b><span>PS5 firmware 14.42</span></div>
+      <div class="item"><b>PAGE STATUS</b><span>Loaded successfully</span></div>
+      <div class="item"><b>EXPLOIT STATUS</b><span>Not implemented</span></div>
+    </div>
+    <div class="actions">
+      <a class="primary" href="https://github.com/Hamouddabest/PSescape">View source repository</a>
+      <a class="secondary" href="https://ps5-page-reachability.lovable.app">Open reachability test</a>
+    </div>
+    <p class="note">PsEscape is an independent project. Firmware compatibility and exploit functionality are not verified by this page.</p>
+  </section>
+</main>
+</body>
+</html>
